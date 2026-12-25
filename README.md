@@ -29,12 +29,13 @@ Tidak ada scraping: integrasi hanya lewat API resmi.
 
 Tanpa akun apa pun: buka `public/index.html` (mockup). Tes: `npm test` (Node 22+).
 
-Live:
+URL: https://pulseboard.ferry-swasono.workers.dev (D1 `pulseboard` sudah dibuat dan berisi skema).
+
+Mengaktifkan data live:
 1. Google Cloud Console: buat project, aktifkan *YouTube Data API v3*, buat API key.
-2. `npx wrangler d1 create pulseboard`, salin `database_id` ke `wrangler.toml`.
-3. `npx wrangler d1 execute pulseboard --remote --file=schema.sql`
-4. `npx wrangler secret put YOUTUBE_API_KEY`
-5. `npx wrangler deploy`
+2. Cloudflare Dashboard: Workers & Pages > pulseboard > Settings > Variables and Secrets, tambah **Secret** `YOUTUBE_API_KEY`.
+
+Deploy ulang: `npx wrangler deploy`.
 
 Data live muncul setelah cron pertama. Lokal: isi `.dev.vars`, jalankan `npx wrangler dev --test-scheduled`, panggil `/__scheduled`.
 

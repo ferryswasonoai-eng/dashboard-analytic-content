@@ -4,6 +4,7 @@ compatibility_date = "2026-12-01"
 
 [assets]
 directory = "./public"
+binding = "ASSETS"
 
 [triggers]
 crons = ["17 * * * *"]   # tiap jam, menit ke-17 (UTC)
@@ -11,7 +12,7 @@ crons = ["17 * * * *"]   # tiap jam, menit ke-17 (UTC)
 [[d1_databases]]
 binding = "DB"
 database_name = "pulseboard"
-database_id = "GANTI_DENGAN_ID_D1"
+database_id = "856d5cca-520a-4a8a-8c14-2deeb49c227c"
 
 [vars]
 KEYWORDS = "rekomendasi kado,rekomendasi hadiah,gift ideas"   # maks 4 (kuota search.list)
